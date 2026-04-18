@@ -1,0 +1,82 @@
+body {
+    margin: 0;
+    font-family: Arial, sans-serif;
+}
+
+/* BARRA SUPERIOR */
+.topbar {
+    background: linear-gradient(to right, #5fa3d3, #2c5d8a);
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    padding: 15px;
+}
+
+.logo h1 {
+    margin: 0;
+}
+
+.logo p {
+    margin: 0;
+}
+
+.datos {
+    text-align: right;
+}
+
+/* CONTENEDOR */
+.container {
+    display: flex;
+}
+
+/* MENU LATERAL */
+.sidebar {
+    width: 230px;
+    background: #dcdcdc;
+    padding: 10px;
+    border-right: 2px solid #999;
+}
+
+.sidebar h3 {
+    text-align: center;
+    background: #bbb;
+    padding: 5px;
+    border: 1px solid #888;
+}
+
+/* BOTONES */
+.sidebar button {
+    width: 100%;
+    padding: 10px;
+    margin: 4px 0;
+    background: linear-gradient(to bottom, #dfefff, #9ec3e6);
+    border: 1px solid #777;
+    cursor: pointer;
+    font-weight: bold;
+}
+
+.sidebar button:hover {
+    background: linear-gradient(to bottom, #bcdcff, #7aa7d4);
+}
+
+/* CONTENIDO PRINCIPAL */
+.main {
+    flex: 1;
+    background: linear-gradient(to bottom, #cfe6ff, #2c5d8a);
+    height: 100vh;
+    padding: 10px;
+}
+
+/* INFO */
+.info-box {
+    background: white;
+    padding: 10px;
+    border: 1px solid #999;
+}
+
+/* CENTRO */
+.centro {
+    text-align: center;
+    margin-top: 80px;
+    color: white;
+}
